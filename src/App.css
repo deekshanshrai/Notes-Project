@@ -1,0 +1,111 @@
+/* Body & Background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("https://image.freeimage.com/image/large-previews/abc123.jpg"); /* Replace with your image URL */
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* Main container */
+.main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 15px;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.title {
+    color: #fff;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+/* Notes container - responsive grid */
+.notes {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding-bottom: 20px;
+}
+
+/* Individual note cards - glassmorphism */
+.note {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    box-shadow: inset -6px 4px 6px rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    padding: 15px;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-wrap: break-word;
+}
+
+/* Note footer */
+.note_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* Textarea inside note */
+.note textarea {
+    background: transparent;
+    border: none;
+    resize: none;
+    color: #fff;
+    font-size: 16px;
+    width: 100%;
+}
+
+.note textarea:focus {
+    outline: none;
+}
+
+.note textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Buttons */
+.note_save {
+    background: transparent;
+    border: 1.5px solid #fff;
+    border-radius: 10px;
+    padding: 5px 12px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.note_save:hover {
+    background: #fff;
+    color: #4b1589;
+}
+
+/* Search bar (optional) */
+.search {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
